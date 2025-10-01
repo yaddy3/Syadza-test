@@ -1,0 +1,217 @@
+<html>
+<head>
+    <title>Books & Paper - D'STATIONARY</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f4f4f4;
+            margin: 0; padding: 0;
+            text-align: center;
+        }
+
+        /* Navbar */
+        nav {
+            background: linear-gradient(90deg, #ff4b2b, #ff416c);
+            height: 55px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+            position: sticky; top: 0; z-index: 999;
+        }
+        nav ul { margin: 0; padding: 0; list-style: none; display: flex; }
+        nav ul li { margin: 0 15px; position: relative; }
+        nav ul li a {
+            color: white; font-weight: 600; text-decoration: none;
+            padding: 8px 14px; border-radius: 6px; transition: 0.3s;
+        }
+        nav ul li a:hover { background: rgba(255,255,255,0.2); }
+        nav ul li ul {
+            display: none; position: absolute; top: 40px; left: 0;
+            background: white; border-radius: 6px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.2); padding: 5px 0; min-width: 160px;
+        }
+        nav ul li:hover ul { display: block; }
+        nav ul li ul li a {
+            color: #333; display: block; padding: 10px 15px;
+        }
+        nav ul li ul li a:hover { background: #f2f2f2; }
+
+        /* Banner */
+        header {
+            background-image: url("banner-books.jpg");
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            height: 220px;
+        }
+
+        /* Judul */
+        .judul {
+            margin: 25px 0;
+            font-size: 28px;
+            font-weight: bold;
+            color: #ff416c;
+        }
+
+        /* Marquee Promo */
+        .promo {
+            background:#ff416c; color:white; padding:10px; font-weight:bold; text-align:center;
+        }
+
+        .promo marquee { font-size:16px; }
+
+        /* Konten utama */
+        main {
+            padding: 40px;
+            background-color: #fff;
+            margin: 20px auto;
+            width: 85%;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        main h2 { color: #ff416c; margin-bottom: 15px; }
+        main p { font-size: 17px; color: #444; }
+
+        /* Grid Produk */
+        .produk-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+        .produk-item {
+            background: #fff; border-radius: 12px; padding: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .produk-item:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+        .produk-item img {
+            width: 100%; height: 180px; object-fit: cover; border-radius: 10px;
+        }
+        .produk-item h3 { margin: 12px 0 5px; color: #333; }
+        .produk-item p { color: #ff416c; font-weight: bold; font-size: 16px; }
+
+        /* Footer */
+        footer {
+            margin-top: 30px; padding: 15px;
+            background: #222; color: #fff; text-align: center;
+            font-size: 14px; letter-spacing: 0.5px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav>
+        <ul>
+            <li><a href="store.html">Home</a></li>
+            <li><a href="profil.html">Profil</a></li>
+            <li>
+                <a href="#">Produk ▾</a>
+                <ul>
+                    <li><a href="alattulis.html">✍ Writing Stuff</a></li>
+                    <li><a href="booknotebook.html">📒 Books & Paper</a></li>
+                    <li><a href="storagebox.html">📂 Stay Organized</a></li>
+                    <li><a href="dll.html">✂ Lil Essentials</a></li>
+                    <li><a href="yap.html">📦 Storage & Box</a></li>
+                    <li><a href="digital.html">💻 Digital Stationery</a></li>
+                </ul>
+            </li>
+            <li><a href="mitra.html">Mitra/Agen</a></li>
+            <li><a href="service.html">Service Center</a></li>
+            <li>
+                <a href="#">order ▾</a>
+                <ul>
+                    <li><a href="testimoni.html">Testimoni</a></li>
+                    <li><a href="kritiksaran.html">Kritik & Saran</a></li>
+                    <li><a href="order.html">order</a></li>
+                </ul>
+            </li>
+            <li><a href="kontak.html">Kontak Kami</a></li>
+        </ul>
+    </nav>
+
+    <!-- Marquee Promo -->
+    <div class="promo">
+        <marquee behavior="scroll" direction="left" scrollamount="6">
+            📚 Promo Spesial! Diskon hingga 25% untuk semua buku & notebook minggu ini | 
+            ✨ D'STATIONARY: Buku & Kertas estetik untuk ide tak terbatas! ✨ | 
+            📝 Free gift untuk pembelian di atas Rp150.000 🚀
+        </marquee>
+    </div>
+
+    <!-- Banner -->
+    <header></header>
+
+    <!-- Judul -->
+    <div class="judul">📒 Books & Paper Collection ✨</div>
+
+    <!-- Konten utama -->
+    <main>
+        <h2>📚 Produk Books & Paper</h2>
+        <p>Koleksi buku catatan, binder, dan kertas terbaik untuk belajar maupun kerja lebih produktif!</p>
+
+        <div class="produk-grid">
+            <div class="produk-item">
+                <img src="book1.jpg" alt="Notebook A5">
+                <h3>📓 Notebook A5</h3>
+                <p>Rp 25.000</p>
+            </div>
+            <div class="produk-item">
+                <img src="book2.jpg" alt="Binder Ring">
+                <h3>📒 Binder Ring</h3>
+                <p>Rp 40.000</p>
+            </div>
+            <div class="produk-item">
+                <img src="book3.jpg" alt="Hardcover Journal">
+                <h3>📖 Hardcover Journal</h3>
+                <p>Rp 55.000</p>
+            </div>
+            <div class="produk-item">
+                <img src="book4.jpg" alt="Grid Paper Pad">
+                <h3>📐 Grid Paper Pad</h3>
+                <p>Rp 18.000</p>
+            </div>
+            <div class="produk-item">
+                <img src="book5.jpg" alt="Sketchbook">
+                <h3>🎨 Sketchbook</h3>
+                <p>Rp 35.000</p>
+            </div>
+            <div class="produk-item">
+                <img src="book6.jpg" alt="Planner Book">
+                <h3>📅 Planner Book</h3>
+                <p>Rp 60.000</p>
+            </div>
+            <div class="produk-item">
+                <img src="book7.jpg" alt="Sticky Notes Set">
+                <h3>🗒 Sticky Notes Set</h3>
+                <p>Rp 15.000</p>
+            </div>
+            <div class="produk-item">
+                <img src="book8.jpg" alt="Loose Leaf Paper">
+                <h3>📄 Loose Leaf Paper</h3>
+                <p>Rp 20.000</p>
+            </div>
+            <div class="produk-item">
+                <img src="book9.jpg" alt="Mini Pocket Notebook">
+                <h3>📘 Mini Pocket Notebook</h3>
+                <p>Rp 12.000</p>
+            </div>
+            <div class="produk-item">
+                <img src="book10.jpg" alt="Campus Notebook">
+                <h3>📔 Campus Notebook</h3>
+                <p>Rp 28.000</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        © 2025 D'STATIONARY | Inspiring Ideas, One Page at a Time ✨
+    </footer>
+</body>
+</html>

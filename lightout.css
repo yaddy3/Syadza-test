@@ -1,0 +1,45 @@
+head {
+    box-sizing: border-box;
+}
+
+/* ini style headernya */
+header {
+    background-image: url("banner.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding: 70px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+nav {
+    background-color: #00F00; /* kemungkinan maksudnya #00FF00 (hijau) */
+    height: 50px;
+    line-height: 50px;
+    position: relative;
+    width: 1130px;
+    margin: auto;
+    margin-top: 5px;
+}
+nav a {
+    color: white;
+}
+
+article {
+    float: left;
+    padding: 50px;
+    width: 100%;
+    background-color: #f1f1f1;
+    height: 600px;
+    /* hanya untuk contoh saja */
+}
+
+/* Clear floats after the columns */
+section:after {
+    content: "";
+    display: table;
+    clear: both;
+}

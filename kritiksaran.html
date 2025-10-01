@@ -1,0 +1,173 @@
+<html>
+<head>
+    <title>Kritik & Saran - D'STATIONARY</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f4f4f4;
+            margin: 0; padding: 0;
+        }
+
+        /* Navbar */
+        nav {
+            background: linear-gradient(90deg, #ff4b2b, #ff416c);
+            height: 55px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+            position: sticky; top: 0; z-index: 999;
+        }
+        nav ul { margin: 0; padding: 0; list-style: none; display: flex; }
+        nav ul li { margin: 0 15px; position: relative; }
+        nav ul li a {
+            color: white; font-weight: 600; text-decoration: none;
+            padding: 8px 14px; border-radius: 6px; transition: 0.3s;
+        }
+        nav ul li a:hover { background: rgba(255,255,255,0.2); }
+        nav ul li ul {
+            display: none; position: absolute; top: 40px; left: 0;
+            background: white; border-radius: 6px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.2); padding: 5px 0; min-width: 160px;
+        }
+        nav ul li:hover ul { display: block; }
+        nav ul li ul li a {
+            color: #333; display: block; padding: 10px 15px;
+        }
+        nav ul li ul li a:hover { background: #f2f2f2; }
+
+        /* Marquee Promo */
+        .promo {
+            background:#ff416c; color:white; padding:10px; font-weight:bold; text-align:center;
+        }
+        .promo marquee { font-size:16px; }
+
+        /* Banner */
+        header {
+            background-image: url("banner-kritik.jpg");
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            height: 220px;
+        }
+
+        /* Judul */
+        .judul {
+            margin: 25px 0;
+            font-size: 28px;
+            font-weight: bold;
+            color: #ff416c;
+            text-align: center;
+        }
+
+        /* Form Kritik & Saran */
+        main {
+            width: 85%; margin: 20px auto 50px auto;
+            background: #fff; padding: 35px;
+            border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        form {
+            display: flex; flex-direction: column;
+            gap: 18px;
+        }
+        label {
+            font-weight: bold; color: #ff416c;
+        }
+        input, textarea {
+            padding: 12px 15px; border-radius: 8px;
+            border: 1px solid #ccc; font-size: 15px;
+            width: 100%;
+            transition: border 0.3s;
+        }
+        input:focus, textarea:focus {
+            border-color: #ff2b2b; outline: none;
+        }
+        textarea { resize: vertical; min-height: 120px; }
+
+        button {
+            background: linear-gradient(90deg, #ff4b2b, #ff416c);
+            color: #fff; font-weight: 600;
+            padding: 14px; border: none;
+            border-radius: 8px; font-size: 16px;
+            cursor: pointer; transition: 0.3s;
+        }
+        button:hover { background: linear-gradient(90deg, #ff2b2b, #ff1a53); }
+
+        /* Footer */
+        footer {
+            margin-top: 30px; padding: 15px;
+            background: #222; color: #fff; text-align: center;
+            font-size: 14px; letter-spacing: 0.5px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav>
+        <ul>
+            <li><a href="store.html">Home</a></li>
+            <li><a href="profil.html">Profil</a></li>
+            <li>
+                <a href="#">Produk ▾</a>
+                <ul>
+                    <li><a href="alattulis.html">✍ Writing Stuff</a></li>
+                    <li><a href="booknotebook.html">📒 Books & Paper</a></li>
+                    <li><a href="storagebox.html">📂 Stay Organized</a></li>
+                    <li><a href="dll.html">✂ Lil Essentials</a></li>
+                    <li><a href="yap.html">📦 Storage & Box</a></li>
+                    <li><a href="digital.html">💻 Digital Stationery</a></li>
+                </ul>
+            </li>
+            <li><a href="mitra.html">Mitra/Agen</a></li>
+            <li><a href="service.html">Service Center</a></li>
+            <li>
+                <a href="#">order ▾</a>
+                <ul>
+                    <li><a href="testimoni.html">Testimoni</a></li>
+                    <li><a href="kritiksaran.html">Kritik & Saran</a></li>
+                    <li><a href="order.html">order</a></li>
+                </ul>
+            </li>
+            <li><a href="kontak.html">Kontak Kami</a></li>
+        </ul>
+    </nav>
+
+    <!-- Marquee Promo -->
+    <div class="promo">
+        <marquee behavior="scroll" direction="left" scrollamount="6">
+            ✨ Kirim kritik & saranmu untuk D'STATIONARY agar kami semakin baik! 💌
+        </marquee>
+    </div>
+
+    <!-- Banner -->
+    <header></header>
+
+    <!-- Judul -->
+    <div class="judul">🖊 Kritik & Saran</div>
+
+    <!-- Form Kritik & Saran -->
+    <main>
+        <form action="proses_kritiksaran.php" method="POST">
+            <label for="nama">Nama</label>
+            <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="contoh@email.com" required>
+
+            <label for="subjek">Subjek</label>
+            <input type="text" id="subjek" name="subjek" placeholder="Judul kritik atau saran" required>
+
+            <label for="pesan">Pesan</label>
+            <textarea id="pesan" name="pesan" placeholder="Tulis kritik atau saranmu di sini..." required></textarea>
+
+            <button type="submit">Kirim Pesan</button>
+        </form>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        © 2025 D'STATIONARY | Terima kasih atas masukanmu! ✨
+    </footer>
+</body>
+</html>

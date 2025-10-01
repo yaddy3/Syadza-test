@@ -1,0 +1,253 @@
+<html>
+<head>
+    <title>Profil - D'STATIONARY</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f4f4f4;
+            margin: 0; padding: 0;
+        }
+
+        /* Navbar */
+        nav {
+            background: linear-gradient(90deg, #ff4b2b, #ff416c);
+            height: 55px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+            position: sticky; top: 0; z-index: 999;
+        }
+        nav ul { margin: 0; padding: 0; list-style: none; display: flex; }
+        nav ul li { margin: 0 15px; position: relative; }
+        nav ul li a {
+            color: white; font-weight: 600; text-decoration: none;
+            padding: 8px 14px; border-radius: 6px; transition: 0.3s;
+        }
+        nav ul li a:hover { background: rgba(255,255,255,0.2); }
+        nav ul li ul {
+            display: none; position: absolute; top: 40px; left: 0;
+            background: white; border-radius: 6px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.2); padding: 5px 0; min-width: 160px;
+        }
+        nav ul li:hover ul { display: block; }
+        nav ul li ul li a {
+            color: #333; display: block; padding: 10px 15px;
+        }
+        nav ul li ul li a:hover { background: #f2f2f2; }
+
+        /* Banner */
+        header {
+            width: 100%; height: 220px; overflow: hidden; position: relative;
+        }
+        .banner-slide {
+            display: flex; width: calc(100% * 6); height: 100%;
+            animation: slideHorizontal 12s linear infinite;
+        }
+        .banner-slide img {
+            width: 100%; height: 220px; object-fit: cover; flex-shrink: 0;
+        }
+        @keyframes slideHorizontal {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* Profil Box */
+        .profil-container {
+            width: 80%; margin: 40px auto;
+            background: #fff; border-radius: 12px;
+            padding: 35px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .profil-container h1 { font-size: 28px; color: #ff416c; margin-bottom: 10px; }
+        .profil-container p { font-size: 17px; color: #444; line-height: 1.7; margin: 10px 0; }
+        .profil-highlight { color: #ff2b2b; font-weight: bold; }
+        .profil-list { list-style: none; padding: 0; margin-top: 20px; }
+        .profil-list li {
+            font-size: 16px; margin: 10px 0; color: #333;
+        }
+        .profil-list li::before { content: "✔ "; color: #ff416c; font-weight: bold; }
+
+        /* Slider Produk */
+        .slider-container {
+            position: relative; width: 75%; margin: 40px auto;
+            overflow: hidden; border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2); background: #fff;
+        }
+        .slider { display: flex; transition: transform 0.6s ease-in-out; }
+        .slide { min-width: 100%; flex-shrink: 0; padding: 15px; text-align: center; }
+        .slide img {
+            width: 100%; height: 300px; object-fit: cover; border-radius: 8px;
+        }
+        .slide p { margin-top: 12px; font-size: 16px; font-weight: bold; color: #333; }
+        .prev, .next {
+            position: absolute; top: 50%; transform: translateY(-50%);
+            background: rgba(0,0,0,0.6); color: white; border: none;
+            padding: 12px 15px; cursor: pointer; border-radius: 50%;
+            font-size: 18px; transition: 0.3s;
+        }
+        .prev { left: 15px; } .next { right: 15px; }
+        .prev:hover, .next:hover { background: rgba(0,0,0,0.8); }
+
+        /* Gallery Poster */
+        .gallery {
+            text-align: center; margin: 40px auto;
+        }
+        .gallery h2 { color: red; margin-bottom: 10px; }
+        .gallery img {
+            margin: 10px; border: 3px solid red; border-radius: 10px;
+            width: 380px; height: 230px; object-fit: cover;
+        }
+
+        /* Footer */
+        footer {
+            margin-top: 30px; padding: 15px;
+            background: #222; color: #fff; text-align: center;
+            font-size: 14px; letter-spacing: 0.5px;
+        }
+     </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav>
+        <ul>
+            <li><a href="store.html">Home</a></li>
+            <li><a href="profil.html">Profil</a></li>
+            <li>
+                <a href="#">Produk ▾</a>
+                <ul>
+                    <li><a href="alattulis.html">✍️ Writing Stuff</a></li>
+                    <li><a href="booknotebook.html">📒 Books & Paper</a></li>
+                    <li><a href="storagebox.html">📂 Stay Organized</a></li>
+                    <li><a href="dll.html">✂️ Lil Essentials</a></li>
+                    <li><a href="yap.html">📦 Storage & Box</a></li>
+                    <li><a href="digital.html">💻 Digital Stationery</a></li>
+                </ul>
+            </li>
+            <li><a href="mitra.html">Mitra/Agen</a></li>
+            <li><a href="service.html">Service Center</a></li>
+            <li>
+                <a href="#">order ▾</a>
+                <ul>
+                    <li><a href="testimoni.html">Testimoni</a></li>
+                    <li><a href="kritiksaran.html">Kritik & Saran</a></li>
+                    <li><a href="order.html">order</a></li>
+                </ul>
+            </li>
+            <li><a href="kontak.html">Kontak Kami</a></li>
+        </ul>
+    </nav>
+
+    <!-- Marquee Promo -->
+    <div style="background:#ff416c; color:white; padding:10px; font-weight:bold; text-align:center;">
+        <marquee behavior="scroll" direction="left" scrollamount="6">
+            🎉 Promo Spesial! Gratis Ongkir untuk pembelian di atas Rp100.000 | 
+            ✨ D'STATIONARY: Bikin Belajar Lebih Seru & Produktif! ✨ | 
+            🎁 Banyak pilihan stationery estetik & affordable 🚀
+        </marquee>
+    </div>
+
+    <!-- Banner -->
+    <header>
+        <div class="banner-slide">
+            <img src="bannerprofil.jpg" alt="Banner 1">
+            <img src="banner2.jpg" alt="Banner 2">
+            <img src="banner3.jpg" alt="Banner 3">
+            <img src="bannerprofil.jpg" alt="Banner 1">
+            <img src="banner2.jpg" alt="Banner 2">
+            <img src="banner3.jpg" alt="Banner 3">
+        </div>
+    </header>
+
+    <!-- Profil -->
+    <div class="profil-container">
+        <h1>✨ Tentang <span class="profil-highlight">D'STATIONARY</span> ✨</h1>
+        <p>Selamat datang di <span class="profil-highlight">D'STATIONARY</span>! 🚀</p>
+        <p>Kami hadir sebagai <b>spot edukatif</b> buat stationery keren dan affordable. Dari pulpen halus sampai planner estetik, semua ada biar belajar & kerja kamu makin produktif!</p>
+        <p>Stationery bukan cuma alat tulis, tapi juga <b>penambah mood</b>. Yuk, bikin belajar & nulis makin seru dengan produk kami.</p>
+        <ul class="profil-list">
+            <li>Banyak pilihan, harga ramah</li>
+            <li>Desain estetik, vibes positif</li>
+            <li>Ready stock & kirim cepat</li>
+        </ul>
+        <p style="margin-top:15px; font-weight:bold;">👉 Cari stationery favoritmu sekarang & rasain bedanya! ✨</p>
+    </div>
+
+    <!-- Motivasi -->
+    <section style="text-align:center; margin:40px auto; width:70%;">
+        <h2 style="color:#ff416c;">💡 Kata-Kata Hari Ini</h2>
+        <p style="font-size:18px; color:#444; font-style:italic; margin-top:10px;">
+            "Stationery yang tepat bisa bikin semangat belajar meningkat 2x lipat!" ✨
+        </p>
+    </section>
+
+    <!-- Slider Produk -->
+    <h2 style="color:#333; text-align:center;">✨ Product Highlight ✨</h2>
+    <div class="slider-container">
+        <div class="slider" id="slider">
+            <div class="slide"><img src="produk1.jpg"><p>🖊 Smooth Pen</p></div>
+            <div class="slide"><img src="produk2.jpg"><p>📒 Aesthetic Notebook</p></div>
+            <div class="slide"><img src="produk3.jpg"><p>📂 Organizer Box</p></div>
+            <div class="slide"><img src="produk4.jpg"><p>✂ Cute Essentials</p></div>
+            <div class="slide"><img src="produk5.jpg"><p>💻 Digital Planner</p></div>
+        </div>
+        <button class="prev" onclick="prevSlide()">❮</button>
+        <button class="next" onclick="nextSlide()">❯</button>
+    </div>
+
+    <!-- Testimoni Singkat -->
+    <section style="background:#fff; padding:30px; border-radius:12px; width:80%; margin:40px auto; box-shadow:0 4px 12px rgba(0,0,0,0.1);">
+        <h2 style="color:#333; text-align:center;">🗨 Apa Kata Mereka?</h2>
+        <div style="display:flex; justify-content:space-around; margin-top:20px; flex-wrap:wrap;">
+            <div style="background:#fbe9e7; padding:15px; border-radius:12px; width:250px; margin:10px;">
+                <p>“Pulpen super smooth, bikin nulis ujian lebih pede!”</p>
+                <p style="font-weight:bold; color:#ff416c;">– Aulia, Siswa SMA</p>
+            </div>
+            <div style="background:#e8f5e9; padding:15px; border-radius:12px; width:250px; margin:10px;">
+                <p>“Notebook estetiknya jadi moodbooster tiap hari.”</p>
+                <p style="font-weight:bold; color:#2e7d32;">– Dimas, Mahasiswa</p>
+            </div>
+            <div style="background:#e3f2fd; padding:15px; border-radius:12px; width:250px; margin:10px;">
+                <p>“Pengiriman cepat, barang sesuai ekspektasi. Mantap!”</p>
+                <p style="font-weight:bold; color:#1565c0;">– Rani, Freelancer</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Poster -->
+    <div class="gallery">
+        <h2>📌 Stationary Gallery</h2>
+        <p style="font-size:16px; color:black;">Beberapa poster biar makin semangat belajar & berkarya 👇</p>
+        <img src="poster1.jpg" alt="Poster 1">
+        <img src="poster2.jpg" alt="Poster 2">
+        <img src="poster3.jpg" alt="Poster 3">
+    </div>
+
+    <!-- Fun Fact -->
+    <section style="text-align:center; margin:40px auto; width:70%;">
+        <h2 style="color:#ff416c;">📚 Fun Fact</h2>
+        <p style="font-size:16px; color:#444; margin-top:10px;">
+            Tahukah kamu? Menulis dengan tangan bisa meningkatkan daya ingat hingga 30% lebih baik dibanding hanya mengetik di gadget.
+        </p>
+    </section>
+
+    <footer>
+        © 2025 D'STATIONARY | Stay Creative & Productive ✨
+    </footer>
+
+    <script>
+        let currentIndex = 0;
+        const slider = document.getElementById("slider");
+        const totalSlides = document.querySelectorAll(".slide").length;
+        function showSlide(index) {
+            if (index >= totalSlides) currentIndex = 0;
+            else if (index < 0) currentIndex = totalSlides - 1;
+            else currentIndex = index;
+            slider.style.transform = translateX(${-currentIndex * 100}%);
+        }
+        function nextSlide() { showSlide(currentIndex + 1); }
+        function prevSlide() { showSlide(currentIndex - 1); }
+    </script>
+</body>
+</html>

@@ -1,0 +1,205 @@
+<html>
+<head>
+    <title>Testimoni - D'STATIONARY</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f4f4f4;
+            margin: 0; padding: 0;
+        }
+
+        /* Navbar */
+        nav {
+            background: linear-gradient(90deg, #ff4b2b, #ff416c);
+            height: 55px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+            position: sticky; top: 0; z-index: 999;
+        }
+        nav ul { margin: 0; padding: 0; list-style: none; display: flex; }
+        nav ul li { margin: 0 15px; position: relative; }
+        nav ul li a {
+            color: white; font-weight: 600; text-decoration: none;
+            padding: 8px 14px; border-radius: 6px; transition: 0.3s;
+        }
+        nav ul li a:hover { background: rgba(255,255,255,0.2); }
+        nav ul li ul {
+            display: none; position: absolute; top: 40px; left: 0;
+            background: white; border-radius: 6px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.2); padding: 5px 0; min-width: 160px;
+        }
+        nav ul li:hover ul { display: block; }
+        nav ul li ul li a {
+            color: #333; display: block; padding: 10px 15px;
+        }
+        nav ul li ul li a:hover { background: #f2f2f2; }
+
+        /* Banner */
+        header {
+            background-image: url("banner-testimoni.jpg");
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            height: 220px;
+        }
+
+        /* Marquee Promo */
+        .promo {
+            background:#ff416c; color:white; padding:10px; font-weight:bold; text-align:center;
+        }
+        .promo marquee { font-size:16px; }
+
+        /* Judul */
+        .judul {
+            margin: 25px 0;
+            font-size: 28px;
+            font-weight: bold;
+            color: #ff416c;
+            text-align: center;
+        }
+
+        /* Konten */
+        main {
+            width: 85%; margin: 20px auto;
+            background: #fff; padding: 35px;
+            border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        /* Testimoni Grid */
+        .testimoni-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+        .testimoni-card {
+            background: #fff; border-radius: 12px;
+            padding: 20px; text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .testimoni-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+        .testimoni-card img {
+            width: 80px; height: 80px;
+            border-radius: 50%; object-fit: cover; margin-bottom: 15px;
+        }
+        .testimoni-card p {
+            font-size: 15px; color: #444; margin-bottom: 10px; line-height: 1.5;
+        }
+        .testimoni-card h4 {
+            font-size: 16px; color: #ff416c; font-weight: bold;
+        }
+
+        /* CTA */
+        .cta {
+            margin-top: 40px; text-align: center;
+        }
+        .cta a {
+            display: inline-block; padding: 12px 25px;
+            background: #ff416c; color: #fff; font-weight: 600;
+            border-radius: 8px; text-decoration: none;
+            transition: 0.3s;
+        }
+        .cta a:hover { background: #ff2b2b; }
+
+        /* Footer */
+        footer {
+            margin-top: 30px; padding: 15px;
+            background: #222; color: #fff; text-align: center;
+            font-size: 14px; letter-spacing: 0.5px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav>
+        <ul>
+            <li><a href="store.html">Home</a></li>
+            <li><a href="profil.html">Profil</a></li>
+            <li>
+                <a href="#">Produk ▾</a>
+                <ul>
+                    <li><a href="alattulis.html">✍ Writing Stuff</a></li>
+                    <li><a href="booknotebook.html">📒 Books & Paper</a></li>
+                    <li><a href="storagebox.html">📂 Stay Organized</a></li>
+                    <li><a href="dll.html">✂ Lil Essentials</a></li>
+                    <li><a href="yap.html">📦 Storage & Box</a></li>
+                    <li><a href="digital.html">💻 Digital Stationery</a></li>
+                </ul>
+            </li>
+            <li><a href="mitra.html">Mitra/Agen</a></li>
+            <li><a href="service.html">Service Center</a></li>
+            <li>
+                <a href="#">order ▾</a>
+                <ul>
+                    <li><a href="testimoni.html">Testimoni</a></li>
+                    <li><a href="kritiksaran.html">Kritik & Saran</a></li>
+                    <li><a href="order.html">order</a></li>
+                </ul>
+            </li>
+            <li><a href="kontak.html">Kontak Kami</a></li>
+        </ul>
+    </nav>
+
+    <!-- Marquee Promo -->
+    <div class="promo">
+        <marquee behavior="scroll" direction="left" scrollamount="6">
+            ✨ Lihat pengalaman pelanggan kami! Testimoni asli & jujur dari D'STATIONARY ✨
+        </marquee>
+    </div>
+
+    <!-- Banner -->
+    <header></header>
+
+    <!-- Judul -->
+    <div class="judul">🗨 Testimoni Pelanggan</div>
+
+    <!-- Konten -->
+    <main>
+        <div class="testimoni-grid">
+            <div class="testimoni-card">
+                <img src="user1.jpg" alt="Aulia">
+                <p>“Pulpen super smooth, bikin nulis jadi lebih nyaman & percaya diri!”</p>
+                <h4>– Aulia, Siswa SMA</h4>
+            </div>
+            <div class="testimoni-card">
+                <img src="user2.jpg" alt="Dimas">
+                <p>“Notebook estetiknya bikin semangat belajar meningkat. Recommended banget!”</p>
+                <h4>– Dimas, Mahasiswa</h4>
+            </div>
+            <div class="testimoni-card">
+                <img src="user3.jpg" alt="Rani">
+                <p>“Pengiriman cepat & packaging rapi. Barang sesuai ekspektasi. Mantap!”</p>
+                <h4>– Rani, Freelancer</h4>
+            </div>
+            <div class="testimoni-card">
+                <img src="user4.jpg" alt="Nadia">
+                <p>“Planner digitalnya membantu aku mengatur jadwal kuliah & kerja. Love it!”</p>
+                <h4>– Nadia, Mahasiswi</h4>
+            </div>
+            <div class="testimoni-card">
+                <img src="user5.jpg" alt="Rizky">
+                <p>“Customer service ramah & cepat membalas pertanyaan. Sangat membantu!”</p>
+                <h4>– Rizky, Freelancer</h4>
+            </div>
+        </div>
+
+        <!-- CTA -->
+        <div class="cta">
+            <p style="margin-bottom:15px;">Punya pengalaman juga? Bagikan testimoni kamu sekarang!</p>
+            <a href="kritiksaran.html">Kirim Testimoni</a>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        © 2025 D'STATIONARY | Keep Your Stationery Experience Real ✨
+    </footer>
+</body>
+</html>

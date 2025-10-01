@@ -1,0 +1,217 @@
+<html>
+<head>
+    <title>Lil Essentials - D'STATIONARY</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f4f4f4;
+            margin: 0; padding: 0;
+            text-align: center;
+        }
+
+        /* Navbar */
+        nav {
+            background: linear-gradient(90deg, #ff4b2b, #ff416c);
+            height: 55px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+            position: sticky; top: 0; z-index: 999;
+        }
+        nav ul { margin: 0; padding: 0; list-style: none; display: flex; }
+        nav ul li { margin: 0 15px; position: relative; }
+        nav ul li a {
+            color: white; font-weight: 600; text-decoration: none;
+            padding: 8px 14px; border-radius: 6px; transition: 0.3s;
+        }
+        nav ul li a:hover { background: rgba(255,255,255,0.2); }
+        nav ul li ul {
+            display: none; position: absolute; top: 40px; left: 0;
+            background: white; border-radius: 6px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.2); padding: 5px 0; min-width: 160px;
+        }
+        nav ul li:hover ul { display: block; }
+        nav ul li ul li a {
+            color: #333; display: block; padding: 10px 15px;
+        }
+        nav ul li ul li a:hover { background: #f2f2f2; }
+
+        /* Banner */
+        header {
+            background-image: url("banner-essentials.jpg");
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            height: 220px;
+        }
+
+        /* Judul */
+        .judul {
+            margin: 25px 0;
+            font-size: 28px;
+            font-weight: bold;
+            color: #ff416c;
+        }
+
+        /* Marquee Promo */
+        .promo {
+            background:#ff416c; color:white; padding:10px; font-weight:bold; text-align:center;
+        }
+
+        .promo marquee { font-size:16px; }
+
+        /* Konten utama */
+        main {
+            padding: 40px;
+            background-color: #fff;
+            margin: 20px auto;
+            width: 85%;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        main h2 { color: #ff416c; margin-bottom: 15px; }
+        main p { font-size: 17px; color: #444; }
+
+        /* Grid Produk */
+        .produk-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+        .produk-item {
+            background: #fff; border-radius: 12px; padding: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .produk-item:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+        .produk-item img {
+            width: 100%; height: 180px; object-fit: cover; border-radius: 10px;
+        }
+        .produk-item h3 { margin: 12px 0 5px; color: #333; }
+        .produk-item p { color: #ff416c; font-weight: bold; font-size: 16px; }
+
+        /* Footer */
+        footer {
+            margin-top: 30px; padding: 15px;
+            background: #222; color: #fff; text-align: center;
+            font-size: 14px; letter-spacing: 0.5px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav>
+        <ul>
+            <li><a href="store.html">Home</a></li>
+            <li><a href="profil.html">Profil</a></li>
+            <li>
+                <a href="#">Produk ▾</a>
+                <ul>
+                    <li><a href="alattulis.html">✍ Writing Stuff</a></li>
+                    <li><a href="booknotebook.html">📒 Books & Paper</a></li>
+                    <li><a href="storagebox.html">📂 Stay Organized</a></li>
+                    <li><a href="dll.html">✂ Lil Essentials</a></li>
+                    <li><a href="yap.html">📦 Storage & Box</a></li>
+                    <li><a href="digital.html">💻 Digital Stationery</a></li>
+                </ul>
+            </li>
+            <li><a href="mitra.html">Mitra/Agen</a></li>
+            <li><a href="service.html">Service Center</a></li>
+            <li>
+                <a href="#">order ▾</a>
+                <ul>
+                    <li><a href="testimoni.html">Testimoni</a></li>
+                    <li><a href="kritiksaran.html">Kritik & Saran</a></li>
+                    <li><a href="order.html">order</a></li>
+                </ul>
+            </li>
+            <li><a href="kontak.html">Kontak Kami</a></li>
+        </ul>
+    </nav>
+
+    <!-- Marquee Promo -->
+    <div class="promo">
+        <marquee behavior="scroll" direction="left" scrollamount="6">
+            ✂ Diskon Lil Essentials minggu ini hingga 15%! | 
+            🌟 Alat kecil tapi penting untuk belajar & kerja | 
+            🛍 Gratis ongkir untuk pembelian Rp100.000 ke atas 🚀
+        </marquee>
+    </div>
+
+    <!-- Banner -->
+    <header></header>
+
+    <!-- Judul -->
+    <div class="judul">✂ Lil Essentials Collection ✨</div>
+
+    <!-- Konten utama -->
+    <main>
+        <h2>🖇 Produk Lil Essentials</h2>
+        <p>Peralatan kecil tapi esensial, mulai dari cutter, sticky notes, penghapus, hingga aksesori stationery lainnya!</p>
+
+        <div class="produk-grid">
+            <div class="produk-item">
+                <img src="cutter.jpg" alt="Cutter">
+                <h3>🗡 Mini Cutter</h3>
+                <p>Rp 15.000</p>
+            </div>
+            <div class="produk-item">
+                <img src="sticky.jpg" alt="Sticky Notes">
+                <h3>📌 Sticky Notes</h3>
+                <p>Rp 12.000</p>
+            </div>
+            <div class="produk-item">
+                <img src="penghapus.jpg" alt="Eraser">
+                <h3>🩹 Penghapus</h3>
+                <p>Rp 8.000</p>
+            </div>
+            <div class="produk-item">
+                <img src="stapler.jpg" alt="Stapler">
+                <h3>📎 Mini Stapler</h3>
+                <p>Rp 25.000</p>
+            </div>
+            <div class="produk-item">
+                <img src="pencilsharpener.jpg" alt="Sharpener">
+                <h3>✏ Pencil Sharpener</h3>
+                <p>Rp 10.000</p>
+            </div>
+            <div class="produk-item">
+                <img src="ruler.jpg" alt="Ruler">
+                <h3>📏 Ruler</h3>
+                <p>Rp 12.000</p>
+            </div>
+            <div class="produk-item">
+                <img src="binderclip.jpg" alt="Binder Clip">
+                <h3>📎 Binder Clip</h3>
+                <p>Rp 7.000</p>
+            </div>
+            <div class="produk-item">
+                <img src="washi.jpg" alt="Washi Tape">
+                <h3>🎀 Washi Tape</h3>
+                <p>Rp 20.000</p>
+            </div>
+            <div class="produk-item">
+                <img src="paperclip.jpg" alt="Paper Clip">
+                <h3>📎 Paper Clip</h3>
+                <p>Rp 5.000</p>
+            </div>
+            <div class="produk-item">
+                <img src="highlighter.jpg" alt="Highlighter">
+                <h3>🖍 Highlighter</h3>
+                <p>Rp 18.000</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        © 2025 D'STATIONARY | Small Tools, Big Impact ✨
+    </footer>
+</body>
+</html>

@@ -1,0 +1,203 @@
+<html>
+<head>
+    <title>Mitra/Agen - D'STATIONARY</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f4f4f4;
+            margin: 0; padding: 0;
+        }
+
+        /* Navbar */
+        nav {
+            background: linear-gradient(90deg, #ff4b2b, #ff416c);
+            height: 55px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+            position: sticky; top: 0; z-index: 999;
+        }
+        nav ul { margin: 0; padding: 0; list-style: none; display: flex; }
+        nav ul li { margin: 0 15px; position: relative; }
+        nav ul li a {
+            color: white; font-weight: 600; text-decoration: none;
+            padding: 8px 14px; border-radius: 6px; transition: 0.3s;
+        }
+        nav ul li a:hover { background: rgba(255,255,255,0.2); }
+        nav ul li ul {
+            display: none; position: absolute; top: 40px; left: 0;
+            background: white; border-radius: 6px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.2); padding: 5px 0; min-width: 160px;
+        }
+        nav ul li:hover ul { display: block; }
+        nav ul li ul li a {
+            color: #333; display: block; padding: 10px 15px;
+        }
+        nav ul li ul li a:hover { background: #f2f2f2; }
+
+        /* Banner */
+        header {
+            background-image: url("banner-mitra.jpg");
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            height: 220px;
+        }
+
+        /* Marquee Promo */
+        .promo {
+            background:#ff416c; color:white; padding:10px; font-weight:bold; text-align:center;
+        }
+        .promo marquee { font-size:16px; }
+
+        /* Judul */
+        .judul {
+            margin: 25px 0;
+            font-size: 28px;
+            font-weight: bold;
+            color: #ff416c;
+        }
+
+        /* Konten */
+        main {
+            width: 85%; margin: 20px auto;
+            background: #fff; padding: 35px;
+            border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        main h2 { color: #ff416c; margin-bottom: 20px; }
+        main p { font-size: 16px; color: #444; line-height: 1.6; }
+
+        /* Grid Mitra */
+        .mitra-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+        .mitra-card {
+            background: #fff; border-radius: 12px;
+            padding: 20px; text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .mitra-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+        .mitra-card img {
+            width: 120px; height: 120px;
+            object-fit: cover; border-radius: 50%;
+            margin-bottom: 15px;
+            border: 3px solid #ff416c;
+        }
+        .mitra-card h3 { margin: 10px 0 5px; color: #333; }
+        .mitra-card p { font-size: 15px; color: #ff416c; font-weight: bold; }
+
+        /* Kontak/CTA */
+        .cta {
+            margin-top: 40px; text-align: center;
+        }
+        .cta a {
+            display: inline-block; padding: 12px 25px;
+            background: #ff416c; color: #fff; font-weight: 600;
+            border-radius: 8px; text-decoration: none;
+            transition: 0.3s;
+        }
+        .cta a:hover { background: #ff2b2b; }
+
+        /* Footer */
+        footer {
+            margin-top: 30px; padding: 15px;
+            background: #222; color: #fff; text-align: center;
+            font-size: 14px; letter-spacing: 0.5px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav>
+        <ul>
+            <li><a href="store.html">Home</a></li>
+            <li><a href="profil.html">Profil</a></li>
+            <li>
+                <a href="#">Produk ▾</a>
+                <ul>
+                    <li><a href="alattulis.html">✍ Writing Stuff</a></li>
+                    <li><a href="booknotebook.html">📒 Books & Paper</a></li>
+                    <li><a href="storagebox.html">📂 Stay Organized</a></li>
+                    <li><a href="dll.html">✂ Lil Essentials</a></li>
+                    <li><a href="yap.html">📦 Storage & Box</a></li>
+                    <li><a href="digital.html">💻 Digital Stationery</a></li>
+                </ul>
+            </li>
+            <li><a href="mitra.html">Mitra/Agen</a></li>
+            <li><a href="service.html">Service Center</a></li>
+            <li>
+                <a href="#">order ▾</a>
+                <ul>
+                    <li><a href="testimoni.html">Testimoni</a></li>
+                    <li><a href="kritiksaran.html">Kritik & Saran</a></li>
+                    <li><a href="order.html">order</a></li>
+                </ul>
+            </li>
+            <li><a href="kontak.html">Kontak Kami</a></li>
+        </ul>
+    </nav>
+
+    <!-- Marquee Promo -->
+    <div class="promo">
+        <marquee behavior="scroll" direction="left" scrollamount="6">
+            🚀 Bergabung jadi Mitra/Agen D'STATIONARY! | ✨ Dapatkan keuntungan & stok eksklusif | 🛍 Support penjualan kreatif & cepat
+        </marquee>
+    </div>
+
+    <!-- Banner -->
+    <header></header>
+
+    <!-- Judul -->
+    <div class="judul">🤝 Mitra & Agen Resmi D'STATIONARY</div>
+
+    <!-- Konten -->
+    <main>
+        <h2>Kenapa Jadi Mitra/Agen?</h2>
+        <p>Bergabung dengan jaringan Mitra/Agen D'STATIONARY memberi kamu kesempatan untuk menjual produk stationery estetik, mendapatkan keuntungan menarik, dan menjadi bagian dari komunitas kreatif kami.</p>
+
+        <!-- Grid Mitra -->
+        <div class="mitra-grid">
+            <div class="mitra-card">
+                <img src="mitra1.jpg" alt="Mitra 1">
+                <h3>📍 Toko Kreatif Bandung</h3>
+                <p>Kontak: 0812-3456-7890</p>
+            </div>
+            <div class="mitra-card">
+                <img src="mitra2.jpg" alt="Mitra 2">
+                <h3>📍 Stationery Surabaya</h3>
+                <p>Kontak: 0812-9876-5432</p>
+            </div>
+            <div class="mitra-card">
+                <img src="mitra3.jpg" alt="Mitra 3">
+                <h3>📍 PaperHouse Jakarta</h3>
+                <p>Kontak: 0813-1234-5678</p>
+            </div>
+            <div class="mitra-card">
+                <img src="mitra4.jpg" alt="Mitra 4">
+                <h3>📍 Kreatif Corner Yogyakarta</h3>
+                <p>Kontak: 0813-8765-4321</p>
+            </div>
+        </div>
+
+        <!-- Call to Action -->
+        <div class="cta">
+            <p style="margin-bottom:15px;">Mau jadi Mitra/Agen D'STATIONARY juga?</p>
+            <a href="kontak.html">Hubungi Kami Sekarang</a>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        © 2025 D'STATIONARY | Grow Your Business & Creativity ✨
+    </footer>
+</body>
+</html>
